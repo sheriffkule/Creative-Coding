@@ -1,0 +1,9 @@
+body {
+    background-color: darkolivegreen;
+}
+
+canvas {
+    background-color: #bbb;
+    margin: 3px;
+    border-radius: 10px;
+}
