@@ -8,6 +8,11 @@ drawItemFunctions[4] = drawCane;
 drawItemFunctions[5] = drawBow;
 drawItemFunctions[6] = drawBell;
 drawItemFunctions[7] = drawSnowball;
+drawItemFunctions[8] = drawCandle;
+drawItemFunctions[9] = drawGlove;
+drawItemFunctions[10] = drawCandy;
+drawItemFunctions[11] = drawSnowFlake;
+drawItemFunctions[12] = drawSledge;
 
 for (let day = 1; day <= 24; day++) {
   const canvas = document.createElement('canvas');
