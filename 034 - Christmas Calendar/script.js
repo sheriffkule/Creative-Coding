@@ -21,6 +21,9 @@ drawItemFunctions[17] = drawCookie;
 drawItemFunctions[18] = drawGlobe;
 drawItemFunctions[19] = drawBells;
 drawItemFunctions[20] = drawSnowMan;
+drawItemFunctions[21] = drawCrown;
+drawItemFunctions[22] = drawSkate;
+drawItemFunctions[23] = drawReindeer;
 
 for (let day = 1; day <= 24; day++) {
   const canvas = document.createElement('canvas');
