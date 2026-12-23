@@ -13,6 +13,10 @@ drawItemFunctions[9] = drawGlove;
 drawItemFunctions[10] = drawCandy;
 drawItemFunctions[11] = drawSnowFlake;
 drawItemFunctions[12] = drawSledge;
+drawItemFunctions[13] = drawTree;
+drawItemFunctions[14] = drawHat;
+drawItemFunctions[15] = drawCalendar;
+drawItemFunctions[15] = drawPresent;
 
 for (let day = 1; day <= 24; day++) {
   const canvas = document.createElement('canvas');
